@@ -35,11 +35,13 @@ expense-tracker/
 
 ### Prerequisites
 * **Python 3.10+** installed and available on your PATH (`python3 --version`).
+* **Git** installed (`git --version`) if cloning from a repository.
 * No external third-party packages are required; the project uses only the Python Standard Library.
 
-### 1. Navigate to the Project Directory
+### 1. Clone the Repository & Enter the Project Directory
 ```bash
-cd /Users/djagtap/Documents/Personal/MCA/expense-tracker
+git clone https://github.com/dhirajdj30/expense-tracker.git
+cd expense-tracker
 ```
 
 ### 2. Create and Activate a Virtual Environment (`venv`)
@@ -52,7 +54,7 @@ source .venv/bin/activate
 ```
 
 **On Windows (Command Prompt / PowerShell):**
-```powershell
+```bash
 python -m venv .venv
 .venv\Scripts\activate
 ```
